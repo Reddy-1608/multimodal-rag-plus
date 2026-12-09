@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+# Secrets
+.env
+*.key
+# Data / outputs
+results/
+outputs/
+*.sqlite
+*.db
+checkpoints/
+runs/
+wandb/
+*.pt
+*.safetensors
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
